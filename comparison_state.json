@@ -2,9 +2,9 @@
   "started_utc": "2026-10-25T23:45:54.917100+00:00",
   "strategies": {
     "sma": {
-      "cash": 9663.422209770246,
-      "btc": 0,
-      "entry": null,
+      "cash": 8697.07998879322,
+      "btc": 0.02097986649765016,
+      "entry": 46014.3957,
       "day": "2026-12-18",
       "day_start_equity": 9678.027177045722,
       "trades": [
@@ -407,6 +407,11 @@
           "utc": 1797566400,
           "side": "SELL",
           "price": 44553.61205
+        },
+        {
+          "utc": 1797627600,
+          "side": "BUY",
+          "price": 46014.3957
         }
       ],
       "equity_history": [
@@ -8249,6 +8254,22 @@
         {
           "utc": 1797613200,
           "equity": 9663.42
+        },
+        {
+          "utc": 1797616800,
+          "equity": 9663.42
+        },
+        {
+          "utc": 1797620400,
+          "equity": 9663.42
+        },
+        {
+          "utc": 1797624000,
+          "equity": 9663.42
+        },
+        {
+          "utc": 1797627600,
+          "equity": 9661.97
         }
       ]
     },
@@ -16600,6 +16621,22 @@
         {
           "utc": 1797613200,
           "equity": 9463.4
+        },
+        {
+          "utc": 1797616800,
+          "equity": 9463.4
+        },
+        {
+          "utc": 1797620400,
+          "equity": 9463.4
+        },
+        {
+          "utc": 1797624000,
+          "equity": 9463.4
+        },
+        {
+          "utc": 1797627600,
+          "equity": 9463.4
         }
       ]
     },
@@ -24541,11 +24578,27 @@
         {
           "utc": 1797613200,
           "equity": 9920.77
+        },
+        {
+          "utc": 1797616800,
+          "equity": 9920.77
+        },
+        {
+          "utc": 1797620400,
+          "equity": 9920.77
+        },
+        {
+          "utc": 1797624000,
+          "equity": 9920.77
+        },
+        {
+          "utc": 1797627600,
+          "equity": 9920.77
         }
       ]
     }
   },
-  "last_candle": 1797613200,
-  "updated_utc": "2026-12-18T18:14:24.801441+00:00",
+  "last_candle": 1797627600,
+  "updated_utc": "2026-12-18T22:15:11.264989+00:00",
   "assumptions": "USD; 0.1% fee and 0.05% slippage per side; 10% allocation; 3% close-based stop; 2% UTC-day circuit breaker; simulated hourly-close fills. No real orders."
 }
