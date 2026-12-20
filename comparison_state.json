@@ -8451,6 +8451,22 @@
         {
           "utc": 1797786000,
           "equity": 9668.23
+        },
+        {
+          "utc": 1797789600,
+          "equity": 9668.23
+        },
+        {
+          "utc": 1797793200,
+          "equity": 9668.23
+        },
+        {
+          "utc": 1797796800,
+          "equity": 9668.23
+        },
+        {
+          "utc": 1797800400,
+          "equity": 9668.23
         }
       ]
     },
@@ -17004,6 +17020,22 @@
         {
           "utc": 1797786000,
           "equity": 9469.03
+        },
+        {
+          "utc": 1797789600,
+          "equity": 9469.03
+        },
+        {
+          "utc": 1797793200,
+          "equity": 9469.03
+        },
+        {
+          "utc": 1797796800,
+          "equity": 9469.03
+        },
+        {
+          "utc": 1797800400,
+          "equity": 9469.03
         }
       ]
     },
@@ -25147,11 +25179,27 @@
         {
           "utc": 1797786000,
           "equity": 9907.43
+        },
+        {
+          "utc": 1797789600,
+          "equity": 9907.43
+        },
+        {
+          "utc": 1797793200,
+          "equity": 9907.43
+        },
+        {
+          "utc": 1797796800,
+          "equity": 9907.43
+        },
+        {
+          "utc": 1797800400,
+          "equity": 9907.43
         }
       ]
     }
   },
-  "last_candle": 1797786000,
-  "updated_utc": "2026-12-20T18:40:41.381415+00:00",
+  "last_candle": 1797800400,
+  "updated_utc": "2026-12-20T22:37:33.010025+00:00",
   "assumptions": "USD; 0.1% fee and 0.05% slippage per side; 10% allocation; 3% close-based stop; 2% UTC-day circuit breaker; simulated hourly-close fills. No real orders."
 }
