@@ -9055,6 +9055,18 @@
         {
           "utc": 1798311600,
           "equity": 9722.52
+        },
+        {
+          "utc": 1798315200,
+          "equity": 9722.52
+        },
+        {
+          "utc": 1798318800,
+          "equity": 9722.52
+        },
+        {
+          "utc": 1798322400,
+          "equity": 9722.52
         }
       ]
     },
@@ -18202,6 +18214,18 @@
         {
           "utc": 1798311600,
           "equity": 9447.41
+        },
+        {
+          "utc": 1798315200,
+          "equity": 9447.41
+        },
+        {
+          "utc": 1798318800,
+          "equity": 9447.41
+        },
+        {
+          "utc": 1798322400,
+          "equity": 9447.41
         }
       ]
     },
@@ -26949,11 +26973,23 @@
         {
           "utc": 1798311600,
           "equity": 9890.05
+        },
+        {
+          "utc": 1798315200,
+          "equity": 9890.05
+        },
+        {
+          "utc": 1798318800,
+          "equity": 9890.05
+        },
+        {
+          "utc": 1798322400,
+          "equity": 9890.05
         }
       ]
     }
   },
-  "last_candle": 1798311600,
-  "updated_utc": "2026-12-26T20:15:07.781043+00:00",
+  "last_candle": 1798322400,
+  "updated_utc": "2026-12-26T23:50:53.345160+00:00",
   "assumptions": "USD; 0.1% fee and 0.05% slippage per side; 10% allocation; 3% close-based stop; 2% UTC-day circuit breaker; simulated hourly-close fills. No real orders."
 }
